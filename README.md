@@ -53,12 +53,6 @@ class Ace:
 
 ---
 
-## 🏆 Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=acexyz04&theme=algolia&no-frame=true&margin-w=10&row=1" />
-
----
-
 ## ⚙️ Current Mission
 
 ```yaml
